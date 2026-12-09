@@ -13,7 +13,7 @@ lip repair, FFmpeg for the cut, the kit's mocap runtime for motion capture. The 
 JustVoice's, the family's voice app, through its server's client API (`server/src/justvoice.js`). Plain
 JavaScript, `"type": "module"` everywhere; Vue SFCs; Quasar's components under the kit's (`@delebash/ui`).
 
-`README.md` lists the layout and every difference from Quasar's default; `docs/dev/PRD.md` is what
+`docs/dev/README.md` links to the development guide and family app layout; `docs/dev/PRD.md` is what
 the app is for.
 
 ## Commands

@@ -211,3 +211,11 @@ Read in JustVoice's code and docs (E:\Dev\Web\JustVioce). *code* / *read*.
   Linux may be incompatible with sharp"; sharp's install page (*web*, its Electron and Linux section): Electron's Linux
   binaries link a global glib and leak its symbols, which "may cause" GLib-GObject assertion errors, no workaround,
   Electron issue #46323. Not reproduced: no Linux machine here, and the start checks don't run sharp.
+
+
+### Public website
+
+- The [JustDirect website](https://github.com/delebash/just-direct-website) runs its own manual
+  GitHub Pages workflow. Astro builds the public pages, and Starlight mirrors Help from the
+  app release. The v0.0.1 release archive yielded 8 pages. — *GitHub release + local site
+  build, 2026-12-08*.
