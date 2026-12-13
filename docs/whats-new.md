@@ -1,22 +1,25 @@
 # What's new
 
-## v0.0.2
+## v0.0.3
 
 - JustDirect has new startup artwork and a gold-and-blue **JD** mark in the sidebar and app icon.
 - The startup artwork fills the window.
+- Deleting a film from the films list now works with the version shown on its card.
+- **Create first frames** and **Create picture** replace the old Paint labels.
+- **Help** in the sidebar opens Getting Started.
 
 ## v0.0.1
 
 - **Your films**: make a film with a title, a story and the words for its look, in a wide, tall or
   square shape.
-- **Make the film**: one button that plans, paints, speaks the lines, makes the clips and exports —
+- **Make the film**: one button that plans, creates, speaks the lines, makes the clips and exports —
   every step the film still lacks, never redoing what you've made or changed.
 - **Cards**: the characters, places, props and looks a film reuses in every shot — described in
-  words, with a picture the AI paints on your computer or you take from a file.
+  words, with a picture the AI creates on your computer or you take from a file.
 - **Shots**: the AI plans the film from its story — the cards it needs, then every shot — and after
   you change a shot by hand it carries your change into the later shots. Add, change, move and delete
   shots by hand too.
-- **First frames**: each shot's first frame painted with its cards' pictures, several at a time,
+- **First frames**: each shot's first frame created with its cards' pictures, several at a time,
   checked by a vision model and the best one used; compare them and choose by hand.
 - **Clips**: each shot's first frame made into a clip with its sound — one pass, a long take up to
   13 seconds, drawn to the character's voice, led by paths you draw on the frame or by a guide video.

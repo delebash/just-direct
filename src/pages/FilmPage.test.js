@@ -252,10 +252,10 @@ test("Cards: a character added from its kind's button", async () => {
   expect(server.calls.find((c) => c[0] === "POST" && c[1] === "/v1/films/f1/cards")[2]).toEqual({ kind: "character", name: "Mara", description: "", voice: "a low, weathered voice" });
   expect(document.querySelector(".card-tile")?.textContent).toContain("Mara");
   // painted by the AI (a job): the card shows its picture at once — the job's result is the card
-  await click(byText(".card-tile button", "Paint"));
+  await click(byText(".card-tile button", "Create picture"));
   await settle();
   expect(server.calls.some((c) => c[0] === "POST" && c[1] === "/v1/cards/c1/paint")).toBe(true);
-  expect(byText(".card-tile button", "Paint again")).toBeTruthy();
+  expect(byText(".card-tile button", "Create again")).toBeTruthy();
 });
 
 test("Cards: a character's voice made in JustVoice — its audition, the words it was made from, its models' licences; taken off", async () => {

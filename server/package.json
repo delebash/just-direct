@@ -1,6 +1,6 @@
 {
   "name": "just-direct-server",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "private": true,
   "type": "module",
   "description": "The template app's Node server — every family app's server has this shape: Hono on the kit's platform, run by the desktop app in a utilityProcess, headless as `just-direct-server serve`, or `npm run server` in a checkout. Its own package because the packaged app installs only what src-electron/package.json names (app-structure §Q.3).",

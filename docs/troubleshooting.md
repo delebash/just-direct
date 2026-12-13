@@ -60,7 +60,7 @@ face seen in profile — two people facing each other, side-on — is outside wh
 mouth in the air in front of it. The old clip is kept: press **Use this one** on it, then **Delete** the
 repaired one. For a talking shot you want repaired, plan the speaker facing the camera.
 
-**The first frames weren't checked.** The vision model (Qwen3-VL 8B) isn't set up: the frames are painted and
+**The first frames weren't checked.** The vision model (Qwen3-VL 8B) isn't set up: the frames are created and
 the first one used. Download it on the AI page to have the best of each set chosen for you.
 
 **A model won't load.** Its bar on AI Settings shows why. Usually the model needs more memory than

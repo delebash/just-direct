@@ -1,7 +1,7 @@
 # Getting started
 
 JustDirect is a free AI film studio that runs on your own computer. You describe a story; its AI
-plans the shots, paints the cast, the places and the props once and reuses them, and makes each shot
+plans the shots, creates the cast, the places and the props once and reuses them, and makes each shot
 — and you can change any step by hand. Everything runs on your computer with the AI models it
 downloads; nothing is sent anywhere unless you connect an online AI service with your own key.
 How a film is made: [Your films](films.md).
@@ -90,8 +90,8 @@ downloaded engines' settings).
 2. **Story** — write or paste the story: a few sentences are enough to start.
 3. **Shots → Plan the shots** — the AI adds a card for each character, place and prop, then plans every
    shot. Change any shot by hand; **Carry it forward** updates the later ones.
-4. **Shots → Paint first frames** — each shot's first picture, painted with its cards' pictures so the
-   faces and places stay the same (the cards' pictures are painted first if they have none).
+4. **Shots → Create first frames** — each shot's first picture, created with its cards' pictures so the
+   faces and places stay the same (the cards' pictures are created first if they have none).
 5. **Shots → Speak lines** — the lines in each character's voice, from **JustVoice** (the family's voice
    app — open it first). Do this before the clips: a clip made after its line moves the mouth with it.
 6. **Shots → Make clips** — each first frame made into a moving clip with its sound (several minutes a clip
@@ -107,7 +107,8 @@ already made or changed. The full guide: [Your films](films.md).
 ## Getting around
 
 The sidebar has **Films**, **Motion capture**, **AI Settings**, **App Settings** and **AI tasks**,
-which opens the panel of running and recent AI work. The **?** beside a page's title opens its help page.
+which opens the panel of running and recent AI work. **Help** in the sidebar opens this guide.
+The **?** beside a page's title opens help for that page.
 
 Open **Motion capture** to turn a recorded video into animation or to track a webcam in the **Live**
 tab. You can export a take for an animation tool or use its pose to guide a film clip. See the

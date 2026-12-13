@@ -22,7 +22,7 @@ keeps the settings it started with.
 
 | Setting | Starts at | What it changes |
 |---|---|---|
-| **Long side (pixels)** | 1024 | The long side a card's picture is painted at. |
+| **Long side (pixels)** | 1024 | The long side a card's picture is created at. |
 | **Largest picture file (MB)** | 20 | The largest file a card takes as its picture. |
 
 ## Planning
@@ -37,7 +37,7 @@ keeps the settings it started with.
 
 | Setting | Starts at | What it changes |
 |---|---|---|
-| **Frames a shot gets** | 3 | How many first frames are painted for a shot each time. |
+| **Frames a shot gets** | 3 | How many first frames are created for a shot each time. |
 | **Card pictures with each** | 3 | How many of the shot's cards' pictures go with them — who speaks first, then the other characters, the place, the props. |
 | **Pixels in each card picture** | 262144 | How small those pictures are made: smaller is faster and looks as good. |
 | **Check them and keep the best** | on | Whether a vision model looks at each frame and puts the best one in the film. Off: the first one is used. |
@@ -67,9 +67,9 @@ keeps the settings it started with.
 | **Steps** | 8 | The steps each is made in: more take longer (8 is what was tested). |
 | **New music fades out over (s)** | 2 | The fade out new music gets, so it never stops dead. Each sound's own fades are on the Cut tab. |
 
-## The words pictures are painted from
+## The words pictures are created from
 
-The words each kind of card's picture is painted from, and a shot's first frame and clip. In them, **{name}**
+The words each kind of card's picture is created from, and a shot's first frame and clip. In them, **{name}**
 is the card's name, **{description}** its description and **{look}** the film's look; a first frame also takes
 **{size}** (its framing), **{action}** (what happens) and **{cards}** (each of its cards' looks), and a clip
 those and **{camera}** (the camera's move) and **{line}** (who says what). For example, a character's picture
@@ -85,6 +85,6 @@ body on plain grey, which is what the first frames take as the character's refer
 ## An example
 
 The first frames take long on your card, and the vision check keeps choosing well. Under **First frames** set
-**Frames a shot gets** to 2 and press the group's **Save**: each shot now paints two first frames instead of
+**Frames a shot gets** to 2 and press the group's **Save**: each shot now creates two first frames instead of
 three, and the check still keeps the better one. (A film for a phone needs no setting: choose **Tall** in
 **New film** — 704 × 1280 from the wide size above.)

@@ -152,7 +152,12 @@ async function toPng(bytes) {
 export function router() {
   const app = new Hono();
 
-  app.get("/v1/films", (c) => c.json({ items: films.listFilms(getDb()).map(versioned) }));
+  app.get("/v1/films", (c) => c.json({
+    // List counts are display metadata. Mutations validate the film row's version.
+    items: films.listFilms(getDb()).map(({ cardCount, shotCount, ...film }) => ({
+      ...versioned(film), cardCount, shotCount,
+    })),
+  }));
 
   app.post("/v1/films", input({ body: FilmIn }), (c) => {
     const body = c.req.valid("json");

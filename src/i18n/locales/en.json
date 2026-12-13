@@ -55,7 +55,7 @@
       "story": "Story",
       "storyHint": "A sentence, a page or a whole script. The AI plans the shots from it, and only from it.",
       "look": "Look",
-      "lookHint": "How the film looks, in a few words — “moody 35mm film, overcast light”. Every picture of the film is painted with them.",
+      "lookHint": "How the film looks, in a few words — “moody 35mm film, overcast light”. Every picture of the film is created with them.",
       "shape": "Shape"
     },
     "shape": {
@@ -85,9 +85,9 @@
     "make": {
       "action": "Make the film",
       "making": "Making the film…",
-      "hint": "Does every step this film still lacks, in order: plans the shots from the story, paints their first frames, speaks the lines, makes the clips and exports the film. Hours on an 8 GB card.",
+      "hint": "Does every step this film still lacks, in order: plans the shots from the story, creates their first frames, speaks the lines, makes the clips and exports the film. Hours on an 8 GB card.",
       "title": "Make the whole film?",
-      "message": "The app does every step this film still lacks, one after another: plans the shots from the story (only when it has none), paints the first frames, speaks the lines in each character's voice (JustVoice, when it's open), makes the clips, and exports the film. It never redoes or overwrites what you've made or changed. On an 8 GB card this takes hours — about seven minutes a clip — and you can stop it on the AI tasks strip; Make the film again carries on where it stopped. Music and sound effects are yours to add on the Cut tab.",
+      "message": "The app does every step this film still lacks, one after another: plans the shots from the story (only when it has none), creates the first frames, speaks the lines in each character's voice (JustVoice, when it's open), makes the clips, and exports the film. It never redoes or overwrites what you've made or changed. On an 8 GB card this takes hours — about seven minutes a clip — and you can stop it on the AI tasks strip; Make the film again carries on where it stopped. Music and sound effects are yours to add on the Cut tab.",
       "confirm": "Make the film",
       "task": "Making {title}",
       "steps": {
@@ -200,20 +200,20 @@
     }
   },
   "frames": {
-    "feature": "Painting a shot's first frame",
+    "feature": "Creating a shot's first frame",
     "title": "Shot {n}'s first frames",
     "alt": "Shot {n}'s first frame",
     "open": "Shot {n}'s first frames",
-    "paintOne": "Paint shot {n}'s first frames",
-    "paintAll": "Paint first frames ({n})",
-    "paintAllAgain": "Paint all first frames again",
-    "paintAllHint": "Paints first frames for every shot that has none — several each, checked, the best kept. A few minutes a shot on an 8 GB card.",
-    "painting": "Painting…",
-    "more": "Paint more",
+    "paintOne": "Create first frames for shot {n}",
+    "paintAll": "Create first frames ({n})",
+    "paintAllAgain": "Create all first frames again",
+    "paintAllHint": "Creates first frames for every shot that has none — several each, checked, the best kept. A few minutes a shot on an 8 GB card.",
+    "painting": "Creating…",
+    "more": "Create more",
     "task": "First frames for shot {n}",
     "allTask": "First frames for {title}",
-    "allDone": "First frames painted for {n} shots",
-    "none": "No first frames yet. Paint some: several are painted, checked, and the best one kept.",
+    "allDone": "First frames created for {n} shots",
+    "none": "No first frames yet. Create some: several are created, checked, and the best one kept.",
     "chosen": "In use",
     "use": "Use this one",
     "score": "Score {s}",
@@ -222,7 +222,7 @@
     "extra": "{n} people who shouldn't be there.",
     "lettering": "Stray lettering.",
     "checkSkipped": "The first frames weren't checked",
-    "cardsPainted": "{n} card pictures were painted first, so the frames keep their faces and places",
+    "cardsPainted": "{n} card pictures were created first, so the frames keep their faces and places",
     "delete": {
       "action": "Delete",
       "title": "Delete this first frame?",
@@ -252,7 +252,7 @@
       "paths": "Draw on the first frame where things should move — a car's route, a blade's arc, the camera's push — and the clip follows.",
       "guide": "A video from a 3D tool (depth, pose or edges) leads the shapes and the motion; the first frame gives the look."
     },
-    "noFrame": "This shot has no first frame yet: the clip will be made from its words alone. Paint its first frames first for a clip that matches the film.",
+    "noFrame": "This shot has no first frame yet: the clip will be made from its words alone. Create its first frames before making the clip for a clip that matches the film.",
     "guideHas": "Guide video: {n} frames",
     "guideNone": "No guide video yet.",
     "guideAdd": "Add a guide video…",
@@ -427,7 +427,7 @@
       "name": "Name",
       "description": "Description",
       "descriptionHint": {
-        "character": "How they look: age, build, hair, clothes — the picture is painted from these words.",
+        "character": "How they look: age, build, hair, clothes — the picture is created from these words.",
         "place": "What the place looks like, its light and its time of day.",
         "prop": "What the object looks like: its shape, colour and material.",
         "look": "The style: the light, the colours, the film stock, the mood."
@@ -454,7 +454,7 @@
     },
     "picture": "Picture",
     "noPicture": "No picture yet",
-    "pictureAfterAdd": "Add the card first; then paint its picture or take one from a file.",
+    "pictureAfterAdd": "Add the card first; then create its picture or take one from a file.",
     "sample": {
       "title": "Voice from a recording",
       "hint": "A few clear seconds of the voice — a file, or recorded here. JustVoice then clones it for their lines, in place of a voice made from the words above. Use a voice you have the right to use.",
@@ -468,11 +468,11 @@
       "words": "What the recording says",
       "wordsHint": "The exact words, if you know them: the voice follows the recording more closely. Saved with the card."
     },
-    "paint": "Paint",
-    "paintAgain": "Paint again",
-    "painting": "Painting…",
-    "paintFeature": "Painting a card's picture",
-    "paintTask": "Painting {name}",
+    "paint": "Create picture",
+    "paintAgain": "Create again",
+    "painting": "Creating…",
+    "paintFeature": "Creating a card's picture",
+    "paintTask": "Creating {name}",
     "paintFailed": "{name}'s picture didn't finish",
     "fromFile": "From a file…",
     "takeOff": "Take off",
@@ -490,11 +490,11 @@
     },
     "general": {
       "filmsTitle": "Films",
-      "filmsHint": "A new film's picture size, as wide (its tall and square shapes follow). Every first frame and clip is painted at the film's size; both sides are steps of 64.",
+      "filmsHint": "A new film's picture size, as wide (its tall and square shapes follow). Every first frame and clip is created at the film's size; both sides are steps of 64.",
       "filmWidth": "Width (pixels)",
       "filmHeight": "Height (pixels)",
       "cardsTitle": "Card pictures",
-      "cardsHint": "The long side a card's picture is painted at, and the largest picture file a card takes.",
+      "cardsHint": "The long side a card's picture is created at, and the largest picture file a card takes.",
       "pictureSide": "Long side (pixels)",
       "maxPictureMegabytes": "Largest picture file (MB)",
       "plannerTitle": "Planning",
@@ -505,8 +505,8 @@
       "windowsTitle": "Other windows",
       "windowsHint": "The app open in more than one place at once — the desktop app, a browser on this server, a phone: how often each one looks for what the others changed. It shows their changes by itself.",
       "checkSeconds": "Look for other windows' changes every (seconds)",
-      "promptsTitle": "The words pictures are painted from",
-      "promptsHint": "Each kind of card's picture is painted from these words: {name} is the card's name, {description} its description and {look} the film's look. A shot's first frame is painted from {size} (its framing), {action} (what happens), {cards} (each of its cards' looks) and {look}; its clip from those and {camera} (the camera's move) and {line} (who says what).",
+      "promptsTitle": "The words pictures are created from",
+      "promptsHint": "Each kind of card's picture is created from these words: {name} is the card's name, {description} its description and {look} the film's look. A shot's first frame is created from {size} (its framing), {action} (what happens), {cards} (each of its cards' looks) and {look}; its clip from those and {camera} (the camera's move) and {line} (who says what).",
       "prompt": {
         "character": "A character",
         "place": "A place",
@@ -549,7 +549,7 @@
       "saves": "your films"
     },
     "about": {
-      "blurb": "A free AI film studio on your own computer: the AI plans the shots, paints the cast, sets and props, makes the clips with their voices, music and sound, and joins them into a film — and you can change any step."
+      "blurb": "A free AI film studio on your own computer: the AI plans the shots, creates the cast, sets and props, makes the clips with their voices, music and sound, and joins them into a film — and you can change any step."
     }
   }
 }

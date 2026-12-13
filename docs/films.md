@@ -10,14 +10,14 @@ title, the words for its look and its shape:
   clip of the film is made at its size. The wide size is **App Settings → General → Films**; both sides
   are steps of 64, the sizes the video engine takes.
 - **Look** is how the whole film looks, in a few words — "moody 35mm film, overcast light". Every
-  picture of the film is painted with them.
+  picture of the film is created with them.
 
 A film's page has its work in tabs.
 
 ## Make the film
 
 **Make the film** at the top of a film's page does every step the film still lacks, one after another:
-it plans the shots from the story (only when there are none yet), paints the first frames of every
+it plans the shots from the story (only when there are none yet), creates the first frames of every
 shot without one (the cards' pictures first), speaks every line not yet spoken in its character's
 voice from **JustVoice** (if JustVoice isn't running, it says so and goes on — a talking clip then
 speaks its line itself), makes the clips of every shot without one, and exports the film. It never redoes or overwrites what you've made or changed, so you can work on the film by
@@ -27,7 +27,7 @@ carries on where it stopped. Music and sound effects are yours to add on the Cut
 On an 8 GB card a whole film takes hours — about seven minutes a clip. Before it starts, the app checks
 that what it needs is installed (the picture model, the clip model, FFmpeg) and names anything missing.
 For example: write a few sentences on the Story tab, press **Make the film**, and come back to a
-planned, painted and exported film on the Cut tab; then change shot 3's action, make its clip again,
+planned, created and exported film on the Cut tab; then change shot 3's action, make its clip again,
 and press **Make the film** once more — only the export runs again.
 
 ## Story
@@ -46,13 +46,13 @@ What the film reuses in every shot, in four kinds:
 - **Props** — objects that matter to the story.
 - **Looks** — a style shown as a picture.
 
-Each card has a picture. **Paint** asks the AI to paint it from the card's description (see
-[The AI features](ai-features.md)); **Paint again** paints another; **From a file…** takes a PNG,
+Each card has a picture. **Create picture** asks the AI to create it from the card's description (see
+[The AI features](ai-features.md)); **Create again** makes another; **From a file…** takes a PNG,
 JPEG or WebP picture of your own (up to 20 MB — **App Settings → General → Card pictures**); **Take
-off** removes it. A character's picture is painted full length on plain grey on purpose: the shots
+off** removes it. A character's picture is created full length on plain grey on purpose: the shots
 use it to keep the same face and clothes.
 
-Painting runs on the **AI tasks** strip, so you can keep working while it paints; the card's picture
+Creating runs on the **AI tasks** strip, so you can keep working while it creates; the card's picture
 changes when it's done. Deleting a card asks first.
 
 ## Shots
@@ -75,22 +75,22 @@ Planning**).
 
 ### First frames
 
-A shot's clip starts from its first frame. **✦** on a shot paints its first frames: several
-candidates (three by default), each painted from the shot's words with its cards' pictures beside
+A shot's clip starts from its first frame. **✦** on a shot creates its first frames: several
+candidates (three by default), each created from the shot's words with its cards' pictures beside
 them — who speaks first, then the other characters, the place, the props — so the faces, clothes and
 places match the rest of the film. A vision model then looks at each one: is everyone and everything
 there, is anyone there who shouldn't be, is there stray lettering, a distorted hand or a doubled
-object. The best one is used. **Paint first frames** in the toolbar does this for every shot that has
-none (all of them are painted first, then all checked — the graphics card holds one model at a time).
+object. The best one is used. **Create first frames** in the toolbar does this for every shot that has
+none (all of them are created first, then all checked — the graphics card holds one model at a time).
 
 A card the frames need that has no picture yet — a character the planner added, say — gets its picture
-painted first, so you can plan and go straight to the first frames. A card that has a picture keeps it.
+created first, so you can plan and go straight to the first frames. A card that has a picture keeps it.
 
 Click a shot's picture to see all its first frames side by side, each with its score and what the check
-found. **Use this one** picks another; **Paint more** paints another set; **Delete** removes one. How
-many are painted, how many card pictures go with each, and whether they're checked are in **App
-Settings → General → First frames**; the words they are painted from are under **The words pictures
-are painted from**.
+found. **Use this one** picks another; **Create more** creates another set; **Delete** removes one. How
+many are created, how many card pictures go with each, and whether they're checked are in **App
+Settings → General → First frames**; the words they are created from are under **The words pictures
+are created from**.
 
 ### Clips
 

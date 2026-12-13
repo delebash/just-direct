@@ -15,8 +15,8 @@ export const FEATURE_CATALOG = [
   // from the card's words and its kind's template (Settings → Pictures).
   FeatureCatalogEntry({
     key: "cards.paint",
-    label: "Paint a card's picture",
-    hint: "Paints the picture of a character, place, prop or look from its description — Paint on a film's Cards tab. Every shot that has the card uses its picture to keep it the same.",
+    label: "Create a card's picture",
+    hint: "Creates a picture of a character, place, prop or look from its description. Choose Create picture on the Cards tab. Shots using that card share its picture for consistency.",
     group: "Cards",
     kind: "image",
   }),
@@ -45,15 +45,15 @@ export const FEATURE_CATALOG = [
   // shot's cards' pictures as references, then checked by a vision model and the best kept.
   FeatureCatalogEntry({
     key: "frames.paint",
-    label: "Paint a shot's first frame",
-    hint: "Paints the first frame of a shot from its words, with its characters', place's and props' pictures so they look the same as everywhere else — First frames on a film's Shots tab.",
+    label: "Create a shot's first frame",
+    hint: "Creates a shot's first frame from its description and uses the card pictures as references. Choose Create first frames on the Shots tab.",
     group: "First frames",
     kind: "image",
   }),
   FeatureCatalogEntry({
     key: "frames.check",
     label: "Check a first frame",
-    hint: "Looks at each first frame painted for a shot — is everyone and everything there, anyone who shouldn't be, stray lettering, a distorted hand — and keeps the best one. Needs a model that can see pictures.",
+    hint: "Checks each first frame created for a shot for missing or extra subjects, stray lettering, and visual artifacts, then keeps the best one. Needs a model that can see pictures.",
     group: "First frames",
   }),
   // A shot's clip (POST /v1/shots/:id/clips, POST /v1/films/:id/clips — jobs; clips.js): LTX-2.3 from the shot's chosen

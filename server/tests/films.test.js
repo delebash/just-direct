@@ -102,7 +102,10 @@ describe("films", () => {
     const film = await newFilm();
     const card = await newCard(film.id, { kind: "prop", name: "Ticket" });
     expect((await upload(card.id, await png())).status).toBe(200);
-    expect((await client.delete(`/v1/films/${film.id}`)).statusCode).toBe(204);
+    const [listed] = (await client.get("/v1/films")).json().items;
+    expect(listed).toMatchObject({ id: film.id, cardCount: 1, shotCount: 0 });
+    expect(listed.version).toBe((await client.get(`/v1/films/${film.id}`)).json().version);
+    expect((await client.delete(`/v1/films/${film.id}`, { headers: { "if-match": listed.version } })).statusCode).toBe(204);
     expect(existsSync(filmDir(dataDir, film.id))).toBe(false);
     expect((await client.patch(`/v1/cards/${card.id}`, { json: { name: "x" } })).statusCode).toBe(404);
     expect((await client.delete(`/v1/films/${film.id}`)).statusCode).toBe(404);
