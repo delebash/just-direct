@@ -1,13 +1,15 @@
 ---
-lede: A video of one person made into animation files — body, fingers and face — on this computer.
+lede: Capture motion from a video or a live webcam in JustDirect. Export animation or use a take to guide a film shot.
 ---
 # Motion capture
 
-Motion capture turns a video of one person into animation files — body, fingers and face — for Blender, Maya, Unreal,
-Unity, iClone or any app that opens FBX, BVH, glTF or USD. It runs on this computer: nothing is uploaded. **Motion
-capture** in the sidebar opens it.
+Open **Motion capture** in the JustDirect sidebar. In **Takes**, add a video of one person to capture body, finger
+and face motion. In [**Live**](#live), track your webcam, record motion or stream it to another app.
 
-## What it needs
+Capture runs on your computer. You can export animation for Blender, Maya, Unreal, Unity or iClone, or use
+[a captured take to guide a shot](#a-take-as-a-shots-guide) in JustDirect.
+
+## What video capture needs
 
 - Windows with an NVIDIA graphics card with 8 GB of memory (the models run on it).
 - One install from the AI page's Motion capture tab: the engine (about 7 GB) and its four models (about 11 GB). Each

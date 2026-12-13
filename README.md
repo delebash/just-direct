@@ -11,7 +11,16 @@ shots, generate clips with dialogue and sound, and edit the finished cut. You ca
 - Plan shots and reuse character, location, prop, and look cards for visual consistency.
 - Generate and compare first frames, animate them with motion guides, and connect JustVoice for character dialogue.
 - Trim and sequence clips, add transitions, music, and effects, and export an MP4.
-- Capture motion from a video or webcam for animation or to guide a shot.
+
+## Motion capture
+
+Open **Motion capture** in the JustDirect sidebar. Import a video to capture body, finger, and face
+motion, or use **Live** to track a webcam. Export animation for Blender, Maya, Unreal, or Unity,
+or use a captured pose to guide a shot in JustDirect.
+
+![Motion capture in JustDirect with Takes and Live tabs and the Add a video button](https://delebash.github.io/just-direct-website/screenshots/mocap.webp)
+
+[Motion capture guide](docs/motion-capture.md) · [Website walkthrough](https://delebash.github.io/just-direct-website/features/#motion)
 
 ## Development
 

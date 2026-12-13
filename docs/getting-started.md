@@ -106,5 +106,9 @@ already made or changed. The full guide: [Your films](films.md).
 
 ## Getting around
 
-The sidebar has **Films**, **AI Settings**, **App Settings** and **AI tasks**, which opens the panel
-of running and recent AI work. The **?** beside a page's title opens its help page.
+The sidebar has **Films**, **Motion capture**, **AI Settings**, **App Settings** and **AI tasks**,
+which opens the panel of running and recent AI work. The **?** beside a page's title opens its help page.
+
+Open **Motion capture** to turn a recorded video into animation or to track a webcam in the **Live**
+tab. You can export a take for an animation tool or use its pose to guide a film clip. See the
+[Motion capture guide](motion-capture.md) for setup and both workflows.
