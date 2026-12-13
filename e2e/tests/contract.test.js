@@ -36,7 +36,7 @@ test("no hand-rolled primitive where the kit or Quasar has the control", () => {
 test("start-up is ONE picture: the static layer is the plate, never a spinner", () => {
   const html = read("index.html").replace(/<!--[\s\S]*?-->/g, ""); // the plate's comment says "no spinner"
   const layout = read("src/layouts/MainLayout.vue");
-  assert.ok(html.includes("splash-plate.svg") && layout.includes("splash-plate.svg"), "index.html and the splash show the same plate");
+  assert.ok(html.includes("splash-plate.jpg") && layout.includes("splash-plate.jpg"), "index.html and the splash show the same plate");
   assert.ok(!/spinner|app-boot__spin/i.test(html), "no spinner in the static layer");
   assert.ok(layout.includes("<BootModelLoad />"), "the load group is the kit's BootModelLoad");
 });

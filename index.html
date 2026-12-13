@@ -32,12 +32,12 @@
          continuous picture: this plate → the splash (while a model warms) → the app. App.vue
          removes it when Vue mounts; the boot file removes it if start-up fails. -->
     <style>
-      #app-boot { position: fixed; inset: 0; z-index: 9999; overflow: hidden; background: #fafaf7; }
-      #app-boot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+      #app-boot { position: fixed; inset: 0; z-index: 9999; overflow: hidden; background: #121e26; }
+      #app-boot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; }
     </style>
   </head>
   <body>
-    <div id="app-boot"><img src="./src/assets/splash-plate.svg" alt="" /></div>
+    <div id="app-boot"><img src="./src/assets/splash-plate.jpg" alt="" /></div>
     <!-- quasar:entry-point -->
   </body>
 </html>

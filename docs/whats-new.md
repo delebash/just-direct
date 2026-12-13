@@ -1,5 +1,10 @@
 # What's new
 
+## v0.0.2
+
+- JustDirect has new startup artwork and a gold-and-blue **JD** mark in the sidebar and app icon.
+- The startup artwork fills the window.
+
 ## v0.0.1
 
 - **Your films**: make a film with a title, a story and the words for its look, in a wide, tall or

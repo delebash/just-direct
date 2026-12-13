@@ -12,3 +12,14 @@
 .notes__pin { color: var(--accent); }
 .notes__actions { display: inline-flex; gap: 2px; }
 .notes__picker { display: none; } /* Import a file: the picker opens from its button */
+
+/* Match the background and artwork fit in index.html. */
+.jd-boot-splash { background: #121e26; }
+.jd-boot-splash .splash__plate { object-fit: fill; }
+.jd-boot-splash .splash__strip {
+  margin-bottom: 7vh;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: var(--surface-2);
+  color: var(--ink);
+}
