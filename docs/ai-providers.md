@@ -25,6 +25,9 @@ all-rounder, for 8 GB graphics cards and up), **Gemma 4 12B** (lighter and faste
 cards) and **Gemma 4 E4B** (for laptops with integrated graphics). **Add a model** takes any GGUF
 model on Hugging Face.
 
+If JustDirect warms your default local model at startup, **Continue without waiting**
+lets you open the app as soon as the warm-up screen appears. The model loads in the background.
+
 ## Online providers
 
 Any OpenAI-compatible service — or OpenAI, Anthropic or Gemini directly — can be added under
